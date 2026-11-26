@@ -74,8 +74,7 @@ internal static class Program
         if (string.IsNullOrWhiteSpace(model)) model = "gpt-6.1-sol";
 
         //KEY
-        string? key = "";
-
+        string? key = Environment.GetEnvironmentVariable("OPENAI_API_KEY")?.Trim();
 
 
         bool offline = forceOffline || string.IsNullOrWhiteSpace(key);
