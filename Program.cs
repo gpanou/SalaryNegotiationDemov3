@@ -73,7 +73,7 @@ internal static class Program
         }
         if (string.IsNullOrWhiteSpace(model)) model = "gpt-6.1-sol";
 
-        //KEY
+        //KEY in Env Variable, not in code. Never commit your key to source control.
         string? key = Environment.GetEnvironmentVariable("OPENAI_API_KEY")?.Trim();
 
 
